@@ -1,0 +1,18 @@
+; -*- mode: emacs-lisp; lexical-binding: t -*-
+
+(eldev-require-version "1.11")
+
+(eldev-use-package-archive 'gnu-elpa)
+(eldev-use-package-archive 'nongnu-elpa)
+(eldev-use-package-archive 'melpa)
+
+(eldev-use-plugin 'autoloads)
+
+(eldev-add-extra-dependencies 'test 'buttercup)
+(eldev-add-loading-roots 'test "test")
+
+;; configuration for the default linters
+(setq byte-compile-docstring-max-column 120)
+(setq checkdoc-permit-comma-termination-flag t)
+
+(setq eldev-project-main-file "utterson.el")
